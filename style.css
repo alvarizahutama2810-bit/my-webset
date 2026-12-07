@@ -1,0 +1,97 @@
+body {
+    font-family:
+        16px/28px,
+        Arial,
+        sans-serif;
+    background-color: #8f8f8f;
+    color: #333;
+    background-image: url(foto.jpeg);
+    background-size: cover;
+}
+
+.container {
+    width: 800px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+.header {
+    padding: 20px;
+    padding-bottom: 5px;
+}
+
+.header .judul {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.header ul li {
+    display: inline-block;
+    margin-top: 20px;
+    margin-right: 5px;
+}
+
+.header a {
+    text-decoration: none;
+    color: #b80baf;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.header a:hover {
+    background-color: #caec09;
+    color: #fff;
+}
+
+.hero {
+    height: fit-content;
+    width: fit-content;
+    background-image: url(foto.jpeg);
+    background-size: cover;
+    background-position: 0 -1880px;
+    border-top: 5px solid #27bbc5;
+    border-bottom: 5px solid #0b88aa;
+}
+
+.content {
+    padding: 20px;
+}
+
+content h2 {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.content penulis {
+    font-size: 11px;
+    margin-bottom: -5px;
+}
+
+.content .penulis a {
+    text-decoration: none;
+    color: #193caf;
+}
+
+.content p {
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.footer {
+    background-color: #312e31;
+    padding: 10px;
+}
+
+.footer .copy {
+    font-size: 12px;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+.content .gambar1 {
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+}
